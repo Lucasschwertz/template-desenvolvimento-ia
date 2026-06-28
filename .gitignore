@@ -1,0 +1,46 @@
+# Configuracao local e segredos
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+credentials.*
+secrets.*
+
+# Saidas geradas, empacotamento e cobertura
+build/
+dist/
+out/
+coverage/
+.coverage
+*.coverage
+*.lcov
+
+# Caches e arquivos temporarios
+.cache/
+.tmp/
+tmp/
+temp/
+*.cache
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+*.bak
+
+# Editores e ambientes de desenvolvimento
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.example.json
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Artefatos locais do projeto
+# [PREENCHER: adicione aqui apenas os padroes gerados pelas tecnologias adotadas]
