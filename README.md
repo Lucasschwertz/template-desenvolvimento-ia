@@ -25,6 +25,41 @@ preenchimento:
 Pesquisar no repositório por: [PREENCHER:
 ```
 
+## Criando um novo projeto a partir deste template
+
+Este repositório é apenas o molde. Não desenvolva aplicações reais diretamente
+nele: mantê-lo limpo, genérico e independente de tecnologia permite que seja
+reutilizado com segurança em projetos diferentes.
+
+Para iniciar um projeto:
+
+1. No GitHub, acesse este repositório e selecione **Use this template** para
+   criar um novo repositório. Não use fork nem reutilize a pasta local do
+   template como projeto.
+2. Crie o novo repositório como **privado** por padrão. Torne-o público somente
+   após uma decisão explícita que considere propriedade intelectual, dados,
+   credenciais, licenças e políticas da organização.
+3. Clone o repositório recém-criado em uma nova pasta local e abra essa pasta no
+   VS Code. Confirme que o repositório remoto configurado é o do projeto, não o
+   repositório-template.
+4. Antes de implementar, substitua os campos de exemplo e documente o projeto
+   em `README.md`, `docs/PRD.md`, `docs/architecture.md`, `docs/roadmap.md`,
+   `docs/testing.md` e `AGENTS.md`.
+5. Revise em conjunto o contexto, o escopo, as restrições, os critérios de
+   aceitação, a arquitetura inicial, a estratégia de testes e as regras de
+   trabalho.
+6. Use o Codex somente depois que esse contexto estiver documentado. Cada tarefa
+   deve partir do repositório específico do projeto e respeitar as instruções do
+   respectivo `AGENTS.md`.
+7. Caso o Lovable seja utilizado, conceda acesso somente ao repositório
+   específico do projeto. Não conceda acesso ao repositório-template nem a
+   outros repositórios sem necessidade e autorização.
+
+O GitHub continua sendo a fonte oficial da verdade para código, documentação,
+histórico e colaboração. Alterações feitas localmente ou por ferramentas
+assistidas por IA só passam a integrar o projeto depois de revisadas e
+registradas no repositório correto.
+
 ## Visão geral
 
 - **Produto:** [PREENCHER: nome e resumo]
